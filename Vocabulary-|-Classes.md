@@ -26,7 +26,11 @@
 | property               | Member                        | `int Property { get; set; }` <br/> Defines a value accessible through getters and setters. |
 | method                 | Member                        | `void DoSomething() {}` <br/> Declares a reusable block of code.                           |
 | event                  | Member                        | `event Action OnSomething;` <br/> Declares a notifier for changes or actions.              |
-| inherited | Concept | class MyDerivedClass : MyBaseClass {}  Represents a class that derives from a base class.
+
+## Concepts
+
+| **Keyword**            | **Formal Name**                 | **Example and Explanation**                                                                 |
+|-------------------------|---------------------------------|--------------------------------------------------------------------------------------------| inherited | Concept | class MyDerivedClass : MyBaseClass {}  Represents a class that derives from a base class.
 | derived | Concept | class MyDerivedClass : MyBaseClass {}  Represents a subclass extending another class.
 | concrete | Concept | class MyConcreteClass {}  Represents a fully implemented class that can be instantiated.
 | abstract | Concept | abstract class MyAbstractClass {}  Represents a class that cannot be instantiated and may contain unimplemented methods.
