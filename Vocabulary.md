@@ -62,6 +62,8 @@
 
 # Method-specific Terms
 
+In some languages, methods and functions are distinct concepts, where methods are associated with objects or classes, and functions can exist independently. However, C# is different. In C#, methods and functions are not differentiated because all callable code belongs to a class or struct. While the term "function" might be used informally to describe a method, especially one that returns a value, every "function" in C# is inherently a method tied to a type. This reflects C#'s object-oriented design, where behavior is encapsulated within classes or structs, leaving no room for standalone functions like in procedural languages.
+
 | **Keyword**            | **Formal Name**                 | **Example and Explanation**                                                                 |
 |-------------------------|---------------------------------|---------------------------------------------------------------------------------------------|
 | public                 | Access Modifier                | `int Do() => default;` <br/> Method accessible from anywhere.                              |
