@@ -31,11 +31,11 @@
 
 | **Keyword**            | **Example and Explanation**                                                                 |
 |-------------------------|---------------------------------------------------------------------------------------------|
-| inherited              | `class MyDerivedClass : MyBaseClass {}` <br/> Represents a class that derives from a base class. |
-| derived                | `class MyDerivedClass : MyBaseClass {}` <br/> Represents a subclass extending another class. |
-| concrete               | `class MyConcreteClass {}` <br/> Represents a fully implemented class that can be instantiated. |
-| abstract               | `abstract class MyAbstractClass {}` <br/> Represents a class that cannot be instantiated and may contain unimplemented methods. |
-| implemented            | `class MyClass : IMyInterface {}` <br/> Represents a class that implements an interface. |
-| multiple inheritance   | `class MyClass : Base1, Base2 {}` <br/> Not supported in C# for classes; only multiple-interfaces can be inherited. |
-| generic                | `class MyClass<T> {}` <br/> Represents a class that operates on a generic type parameter. |
-| disposable             | `class MyClass : IDisposable { public void Dispose() { } }` <br/> Represents a class that implements the `IDisposable` interface for resource cleanup. |
+| **inherited**          | `class MyDerivedClass : MyBaseClass {}` <br/> Represents a class that derives from a base class, inheriting its members. <br/> **Rules**: The class must define or inherit all members required by the base class. The class cannot remove or alter the base class's `sealed` members. |
+| **derived**            | `class MyDerivedClass : MyBaseClass {}` <br/> Represents a subclass extending another class, often adding or overriding functionality. <br/> **Rules**: The class must specify `: BaseClass` to indicate inheritance. The class cannot derive from more than one base class. |
+| **concrete**           | `class MyConcreteClass {}` <br/> Represents a class that is **not abstract or static** and can be instantiated directly. <br/> **Rules**: The class must implement all abstract members if derived from an abstract class or interface. The class cannot contain unimplemented members or the `abstract` or `static` modifiers. |
+| **abstract**           | `abstract class MyAbstractClass {}` <br/> Represents a class that cannot be instantiated directly and may define unimplemented methods. <br/> **Rules**: The class must use the `abstract` modifier. The class cannot include the `sealed` modifier. |
+| **implemented**        | `class MyClass : IMyInterface {}` <br/> Represents a class that fulfills a contract defined by an interface. <br/> **Rules**: The class must implement all members defined in the interface. The class cannot omit required members or implement multiple members with the same name and signature ambiguously. |
+| **multiple inheritance** | `class MyClass : Base1, Base2 {}` <br/> Not supported in C# for classes; multiple interfaces can be inherited, but not multiple base classes. <br/> **Rules**: The class must list multiple interfaces with a comma. The class cannot inherit from more than one class. |
+| **generic**            | `class MyClass<T> {}` <br/> Represents a class that operates on a generic type parameter, allowing flexibility with different data types. <br/> **Rules**: The class must define the generic parameter(s) using angle brackets (`<T>`). The class cannot instantiate or reference generic types without proper constraints (e.g., `where T : class`). |
+| **disposable**         | `class MyClass : IDisposable { public void Dispose() { } }` <br/> Represents a class that implements the `IDisposable` interface to release unmanaged resources. <br/> **Rules**: The class must define the `Dispose` method. The class cannot skip resource cleanup in the `Dispose` implementation. |
