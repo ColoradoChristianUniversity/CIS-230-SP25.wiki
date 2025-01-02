@@ -86,6 +86,7 @@
 | deconstructor          | Member                        | `void Deconstruct(out int id, out string name) { id = Id; name = Name; }` <br/> Allows deconstruction of object properties. |
 | finalizer              | Member                        | `~MyClass() {}` <br/> Executes cleanup logic when the object is garbage-collected.         |
 | field                  | Member                        | `private int _field;` <br/> Declares a variable inside a class.                            |
+| constant               | Member                        | `public const int Value = 1;` <br/> Declares an immutable static variable inside a class.                            |
 | property               | Member                        | `int Property { get; set; }` <br/> Defines a value accessible through getters and setters. |
 | method                 | Member                        | `void DoSomething() {}` <br/> Declares a reusable block of code.                           |
 | event                  | Member                        | `event Action OnSomething;` <br/> Declares a notifier for changes or actions.              |
