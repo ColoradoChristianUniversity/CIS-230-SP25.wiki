@@ -25,3 +25,9 @@ Naming conventions in C# and other languages go beyond ensuring consistent and r
 | **Local Variable**| camelCase <br/> `int localVar = 0;` | snake_case <br/> `local_var = 0` | camelCase <br/> `let localVar = 0;` |
 | **Constant**      | PascalCase <br/> `const int MyConstant = 42;` | UPPER_CASE <br/> `MY_CONSTANT = 42` | UPPER_CASE <br/> `const MY_CONSTANT = 42;` |
 | **Enum**          | PascalCase <br/> `enum Color { Red, Green }` | snake_case or UPPER_CASE <br/> `class Color(Enum): RED = 1` | PascalCase or camelCase <br/> `const Color = { RED: 1, GREEN: 2 };` |
+
+## Summary
+
+**PascalCase**: Class, Interface, Property, Method, Event, Constant, Enum
+
+**camelCase**: Field (private), Parameter, Local Variable
