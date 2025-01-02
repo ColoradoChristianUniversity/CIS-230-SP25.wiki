@@ -1,5 +1,3 @@
-# Class-specific Terms
-
 | **Keyword**            | **Formal Name**                 | **Example and Explanation**                                                                 |
 |-------------------------|---------------------------------|---------------------------------------------------------------------------------------------|
 | public                 | Access Modifier                | `public class MyClass {}` <br/> Class accessible from anywhere.                            |
