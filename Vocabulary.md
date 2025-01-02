@@ -1,0 +1,91 @@
+## Constructs
+
+| C# Construct      | Primary Verbs (Actions)                        |
+|--------------------|-----------------------------------------------|
+| Namespace          | Define, Alias, Reference                     |
+| Scope              | Define, Exit                                 |
+| Interface          | Implement                                    |
+| Base Class         | Inherit, Override                            |
+| Concrete Class     | Instantiate, Deconstruct, Finalize           |
+| Property           | Get (read), Set (write), Init, Require, Back |
+| Field              | Access, Initialize                           |
+| Method             | Invoke, Pass (parameter), Return (result)    |
+| Event              | Raise, Subscribe & Unsubscribe               |
+| Generic            | Constrain, Allow                             |
+| Operator           | Overload, Apply                              |
+| Attribute          | Apply, Decorate                              |
+| String             | Format, Interpolate, Concatenate             |
+| Collection         | Initialize, Add, Remove, Enumerate, Slice    |
+| Exception          | Throw, Catch, Handle                         |
+| Type               | Cast, Check (`is`)                           |
+| Task               | Start, Await, Cancel                         |
+| Thread             | Start, Join, Stop                            |
+| Lock               | Acquire, Release                             |
+| Assembly           | Load, Inspect, Unload                        |
+| Project            | Reference, Build                             |
+| Package            | Reference, Download, Upgrade, Restore        |
+
+# Method-specific Terms
+
+| **Keyword**            | **Formal Name**                 | **Example and Explanation**                                                                 |
+|-------------------------|---------------------------------|---------------------------------------------------------------------------------------------|
+| public                 | Access Modifier                | `int Do() => default;` <br/> Method accessible from anywhere.                              |
+| private                | Access Modifier                | `private int Do() => default;` <br/> Method accessible only within the class.              |
+| protected              | Access Modifier                | `protected int Do() => default;` <br/> Method accessible in the class and its derived classes. |
+| internal               | Access Modifier                | `internal int Do() => default;` <br/> Method accessible within the same assembly.          |
+| protected internal     | Access Modifier                | `protected internal int Do() => default;` <br/> Method accessible in derived classes or same assembly. |
+| private protected      | Access Modifier                | `private protected int Do() => default;` <br/> Method accessible in derived classes within same assembly. |
+| static                 | Modifier                      | `static int Do() => default;` <br/> Method belongs to the class, not an instance.          |
+| virtual                | Modifier                      | `virtual int Do() => default;` <br/> Method can be overridden in derived classes.          |
+| override               | Modifier                      | `override int Do() => default;` <br/> Provides a new implementation for a base class method. |
+| sealed                 | Modifier                      | `sealed override int Do() => default;` <br/> Prevents further overriding of the method.    |
+| abstract               | Modifier                      | `abstract int Do();` <br/> Declares a method without implementation.                       |
+| async                  | Modifier                      | `async Task<int> Do() => await Task.FromResult(default);` <br/> Enables asynchronous method execution. |
+| unsafe                 | Modifier                      | `unsafe int Do() => default;` <br/> Allows use of unsafe code like pointers.               |
+| extern                 | Modifier                      | `extern int Do();` <br/> Declares a method implemented externally.                         |
+| partial                | Modifier                      | `partial int Do();` <br/> Splits method definitions across files.                          |
+| ref                   | Parameter Modifier             | `int Do(ref int value) => value;` <br/> Passes arguments by reference and allows modification. |
+| out                   | Parameter Modifier             | `int Do(out int value) { value = default; return value; }` <br/> Passes arguments by reference for output only. |
+| in                    | Parameter Modifier             | `int Do(in int value) => value;` <br/> Passes arguments by reference as read-only.         |
+| params                | Parameter Modifier             | `int Do(params int[] values) => values.Length;` <br/> Allows a variable number of arguments. |
+| void                  | Return Type                   | `void Do() {}` <br/> Specifies no return value.                                            |
+| `<T>`                 | Generic Type Parameter         | `T Do<T>() => default;` <br/> Declares a generic type parameter.                           |
+| where                 | Generic Constraint             | `T Do<T>() where T : class => default;` <br/> Constrains generic type parameters.          |
+| `{}` block body       | Body Definition                | `int Do() { return default; }` <br/> Defines the method's block body.                      |
+| `=>` expression body  | Body Definition                | `int Do() => default;` <br/> Defines the method's expression body.                         |
+| yield                 | Iteration Statement            | `IEnumerable<int> Do() { yield return 1; }` <br/> Produces a value in an iterator method.  |
+| return                | Statement                     | `int Do() => 1;` <br/> Exits the method and optionally provides a value.                   |
+| throw                 | Statement                     | `int Do() => throw new Exception();` <br/> Signals an error by throwing an exception.      |
+| await                 | Statement                     | `async Task<int> Do() => await Task.FromResult(1);` <br/> Awaits an asynchronous operation. |
+| ref return            | Return Type                   | `ref int Do(ref int value) => ref value;` <br/> Returns a reference to a variable.         |
+| default               | Return Statement              | `int Do() => default;` <br/> Returns the default value for the return type.                |
+
+## Class-specific Terms
+
+| **Keyword**            | **Formal Name**                 | **Example and Explanation**                                                                 |
+|-------------------------|---------------------------------|---------------------------------------------------------------------------------------------|
+| public                 | Access Modifier                | `public class MyClass {}` <br/> Class accessible from anywhere.                            |
+| private                | Access Modifier                | `private class MyClass {}` <br/> Class accessible only within the containing class.        |
+| protected              | Access Modifier                | `protected class MyClass {}` <br/> Class accessible in the containing class and derived classes. |
+| internal               | Access Modifier                | `internal class MyClass {}` <br/> Class accessible within the same assembly.              |
+| protected internal     | Access Modifier                | `protected internal class MyClass {}` <br/> Class accessible in derived classes or within the same assembly. |
+| private protected      | Access Modifier                | `private protected class MyClass {}` <br/> Class accessible in derived classes within the same assembly. |
+| file                   | Access Modifier                | `file class MyClass {}` <br/> Class accessible only within the file it's declared in.      |
+| static                 | Modifier                      | `static class MyClass {}` <br/> Class cannot be instantiated and all members must be static. |
+| abstract               | Modifier                      | `abstract class MyClass {}` <br/> Class cannot be instantiated and must be subclassed.    |
+| sealed                 | Modifier                      | `sealed class MyClass {}` <br/> Class cannot be subclassed.                                |
+| partial                | Modifier                      | `partial class MyClass {}` <br/> Class definition can be split across multiple files.      |
+| unsafe                 | Modifier                      | `unsafe class MyClass {}` <br/> Allows the use of unsafe code within the class.            |
+| record [struct]        | Type Declaration              | `record MyClass(int Id, string Name);` <br/> Declares a type with value semantics.         |
+| class                  | Type Declaration              | `class MyClass {}` <br/> Declares a reference type.                                        |
+| struct                 | Type Declaration              | `struct MyStruct {}` <br/> Declares a value type.                                          |
+| generic type parameter | Generic Feature               | `class MyClass<T> {}` <br/> Allows the class to operate on a generic type.                 |
+| where                  | Generic Constraint            | `class MyClass<T> where T : class {}` <br/> Constrains the generic type.                   |
+| constructor            | Member                        | `MyClass() {}` <br/> Defines initialization logic for the class.                          |
+| primary constructor    | Member                        | `record MyClass(int Id, string Name);` <br/> Declares immutable properties in records.     |
+| deconstructor          | Member                        | `void Deconstruct(out int id, out string name) { id = Id; name = Name; }` <br/> Allows deconstruction of object properties. |
+| finalizer              | Member                        | `~MyClass() {}` <br/> Executes cleanup logic when the object is garbage-collected.         |
+| field                  | Member                        | `private int _field;` <br/> Declares a variable inside a class.                            |
+| property               | Member                        | `int Property { get; set; }` <br/> Defines a value accessible through getters and setters. |
+| method                 | Member                        | `void DoSomething() {}` <br/> Declares a reusable block of code.                           |
+| event                  | Member                        | `event Action OnSomething;` <br/> Declares a notifier for changes or actions.              |
