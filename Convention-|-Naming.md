@@ -1,5 +1,17 @@
 Naming conventions in C# and other languages go beyond ensuring consistent and readable code; they provide critical context and meaning. By following conventions like PascalCase for public members or camelCase for private fields, developers can instantly identify the scope and visibility of a member, as well as its intended ownership. Prefixes like `I` for interfaces or `_` for private fields help convey type and usage at a glance, reducing ambiguity and improving maintainability. Naming conventions act as a shared language within a codebase, offering subtle cues about the role and behavior of code elements, making it easier to navigate, understand, and extend.
 
+## Formats
+
+| **Casing Type**  | **Description**                | **Example**                     |
+|-------------------|--------------------------------|----------------------------------|
+| **PascalCase**    | First letter of each word is capitalized. | `MyClass`, `MyProperty`, `DoSomething` |
+| **camelCase**     | First letter is lowercase; subsequent words are capitalized. | `myField`, `localVar`, `myParam` |
+| **snake_case**    | Words are separated by underscores and all lowercase. | `my_field`, `local_var`, `my_param` |
+| **UPPER_CASE**    | All letters are uppercase, with words separated by underscores. | `MY_CONSTANT`, `MY_EVENT`       |
+| **kebab-case**    | Words are lowercase and separated by hyphens (not common in C#). | `my-variable`                   |
+
+## Applications
+
 | **Type**         | **C#**                          | **Python**                      | **JavaScript**                 | **Java**                      | **C++**                      |
 |-------------------|----------------------------------|----------------------------------|---------------------------------|--------------------------------|------------------------------|
 | **Class**         | PascalCase <br/> `class MyClass { }` | snake_case <br/> `class my_class:` | PascalCase <br/> `class MyClass {}` | PascalCase <br/> `class MyClass {}` | PascalCase <br/> `class MyClass {}` |
