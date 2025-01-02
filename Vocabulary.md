@@ -90,3 +90,31 @@
 | property               | Member                        | `int Property { get; set; }` <br/> Defines a value accessible through getters and setters. |
 | method                 | Member                        | `void DoSomething() {}` <br/> Declares a reusable block of code.                           |
 | event                  | Member                        | `event Action OnSomething;` <br/> Declares a notifier for changes or actions.              |
+
+# Property-specific Terms
+
+| **Keyword/Concept**     | **Formal Name**                 | **Example and Explanation**                                                                 |
+|--------------------------|---------------------------------|---------------------------------------------------------------------------------------------|
+| public                  | Access Modifier                | `public int MyProperty { get; set; }` <br/> Property accessible from anywhere.             |
+| private                 | Access Modifier                | `private int MyProperty { get; set; }` <br/> Property accessible only within the containing class. |
+| protected               | Access Modifier                | `protected int MyProperty { get; set; }` <br/> Property accessible in the containing class and derived classes. |
+| internal                | Access Modifier                | `internal int MyProperty { get; set; }` <br/> Property accessible within the same assembly.|
+| protected internal      | Access Modifier                | `protected internal int MyProperty { get; set; }` <br/> Property accessible in derived classes or within the same assembly. |
+| private protected       | Access Modifier                | `private protected int MyProperty { get; set; }` <br/> Property accessible in derived classes within the same assembly. |
+| static                  | Modifier                      | `static int MyProperty { get; set; }` <br/> Property belongs to the class, not an instance.|
+| virtual                 | Modifier                      | `virtual int MyProperty { get; set; }` <br/> Property can be overridden in derived classes.|
+| override                | Modifier                      | `override int MyProperty { get; set; }` <br/> Provides a new implementation for a base class property. |
+| sealed                  | Modifier                      | `sealed override int MyProperty { get; set; }` <br/> Prevents further overriding of the property. |
+| abstract                | Modifier                      | `abstract int MyProperty { get; set; }` <br/> Declares a property without implementation.  |
+| required                | Modifier                      | `required int MyProperty { get; set; }` <br/> Requires the property to be initialized during object creation. |
+| init                    | Accessor                      | `int MyProperty { get; init; }` <br/> Allows assignment only during object initialization. |
+| auto-prop               | Property Type                 | `int MyProperty { get; set; }` <br/> Declares a property with auto-generated backing field. |
+| computed                | Property Type                 | `int MyProperty => _field + 1;` <br/> Defines a property with logic but no backing field.  |
+| field                   | Backing Field Attribute        | `int MyProperty { get; set; } [field: NonSerialized]` <br/> Applies an attribute to the auto-generated backing field. |
+| readonly<br/>(concept)      | Accessibility         | `int MyProperty { get; }` <br/> Property can only be read, not set.                       |
+| write-only<br/>(concept)    | Accessibility         | `int MyProperty { set { _field = value; } }` <br/> Property can only be written, not read. |
+| private read<br/>(concept)  | Accessibility         | `int MyProperty { private get; set; }` <br/> Getter is private, setter is public or internal. |
+| public write<br/>(concept)  | Accessibility         | `int MyProperty { get; private set; }` <br/> Setter is private, getter is public or internal. |
+| get                     | Accessor                      | `int MyProperty { get { return _field; } }` <br/> Defines the getter for the property.     |
+| set                     | Accessor                      | `int MyProperty { get; set { _field = value; } }` <br/> Defines the setter for the property. |
+
