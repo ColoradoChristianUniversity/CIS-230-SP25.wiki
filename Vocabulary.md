@@ -48,7 +48,8 @@
 | out                   | Parameter Modifier             | `int Do(out int value) { value = default; return value; }` <br/> Passes arguments by reference for output only. |
 | in                    | Parameter Modifier             | `int Do(in int value) => value;` <br/> Passes arguments by reference as read-only.         |
 | params                | Parameter Modifier             | `int Do(params int[] values) => values.Length;` <br/> Allows a variable number of arguments. |
-| void                  | Return Type                   | `void Do() {}` <br/> Specifies no return value.                                            |
+| default                | Parameter Value                | `int Do(int x = default) { return x; }` <br/> Specifies a default value for a parameter.   |
+| optional               | Parameter Value                | `int Do(int x = 42) { return x; }` <br/> Declares a parameter with an optional value.      || void                  | Return Type                   | `void Do() {}` <br/> Specifies no return value.                                            |
 | `<T>`                 | Generic Type Parameter         | `T Do<T>() => default;` <br/> Declares a generic type parameter.                           |
 | where                 | Generic Constraint             | `T Do<T>() where T : class => default;` <br/> Constrains generic type parameters.          |
 | `{}` block body       | Body Definition                | `int Do() { return default; }` <br/> Defines the method's block body.                      |
