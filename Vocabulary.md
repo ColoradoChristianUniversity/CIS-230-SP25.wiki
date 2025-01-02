@@ -25,42 +25,6 @@
 | Project            | Reference, Build                             |
 | Package            | Reference, Download, Upgrade, Restore        |
 
-# Method-specific Terms
-
-| **Keyword**            | **Formal Name**                 | **Example and Explanation**                                                                 |
-|-------------------------|---------------------------------|---------------------------------------------------------------------------------------------|
-| public                 | Access Modifier                | `int Do() => default;` <br/> Method accessible from anywhere.                              |
-| private                | Access Modifier                | `private int Do() => default;` <br/> Method accessible only within the class.              |
-| protected              | Access Modifier                | `protected int Do() => default;` <br/> Method accessible in the class and its derived classes. |
-| internal               | Access Modifier                | `internal int Do() => default;` <br/> Method accessible within the same assembly.          |
-| protected internal     | Access Modifier                | `protected internal int Do() => default;` <br/> Method accessible in derived classes or same assembly. |
-| private protected      | Access Modifier                | `private protected int Do() => default;` <br/> Method accessible in derived classes within same assembly. |
-| static                 | Modifier                      | `static int Do() => default;` <br/> Method belongs to the class, not an instance.          |
-| virtual                | Modifier                      | `virtual int Do() => default;` <br/> Method can be overridden in derived classes.          |
-| override               | Modifier                      | `override int Do() => default;` <br/> Provides a new implementation for a base class method. |
-| sealed                 | Modifier                      | `sealed override int Do() => default;` <br/> Prevents further overriding of the method.    |
-| abstract               | Modifier                      | `abstract int Do();` <br/> Declares a method without implementation.                       |
-| async                  | Modifier                      | `async Task<int> Do() => await Task.FromResult(default);` <br/> Enables asynchronous method execution. |
-| unsafe                 | Modifier                      | `unsafe int Do() => default;` <br/> Allows use of unsafe code like pointers.               |
-| extern                 | Modifier                      | `extern int Do();` <br/> Declares a method implemented externally.                         |
-| partial                | Modifier                      | `partial int Do();` <br/> Splits method definitions across files.                          |
-| ref                   | Parameter Modifier             | `int Do(ref int value) => value;` <br/> Passes arguments by reference and allows modification. |
-| out                   | Parameter Modifier             | `int Do(out int value) { value = default; return value; }` <br/> Passes arguments by reference for output only. |
-| in                    | Parameter Modifier             | `int Do(in int value) => value;` <br/> Passes arguments by reference as read-only.         |
-| params                | Parameter Modifier             | `int Do(params int[] values) => values.Length;` <br/> Allows a variable number of arguments. |
-| default                | Parameter Value                | `int Do(int x = default) { return x; }` <br/> Specifies a default value for a parameter.   |
-| optional               | Parameter Value                | `int Do(int x = 42) { return x; }` <br/> Declares a parameter with an optional value.      || void                  | Return Type                   | `void Do() {}` <br/> Specifies no return value.                                            |
-| `<T>`                 | Generic Type Parameter         | `T Do<T>() => default;` <br/> Declares a generic type parameter.                           |
-| where                 | Generic Constraint             | `T Do<T>() where T : class => default;` <br/> Constrains generic type parameters.          |
-| `{}` block body       | Body Definition                | `int Do() { return default; }` <br/> Defines the method's block body.                      |
-| `=>` expression body  | Body Definition                | `int Do() => default;` <br/> Defines the method's expression body.                         |
-| yield                 | Iteration Statement            | `IEnumerable<int> Do() { yield return 1; }` <br/> Produces a value in an iterator method.  |
-| return                | Statement                     | `int Do() => 1;` <br/> Exits the method and optionally provides a value.                   |
-| throw                 | Statement                     | `int Do() => throw new Exception();` <br/> Signals an error by throwing an exception.      |
-| await                 | Statement                     | `async Task<int> Do() => await Task.FromResult(1);` <br/> Awaits an asynchronous operation. |
-| ref return            | Return Type                   | `ref int Do(ref int value) => ref value;` <br/> Returns a reference to a variable.         |
-| default               | Return Statement              | `int Do() => default;` <br/> Returns the default value for the return type.                |
-
 # Class-specific Terms
 
 | **Keyword**            | **Formal Name**                 | **Example and Explanation**                                                                 |
@@ -92,6 +56,43 @@
 | method                 | Member                        | `void DoSomething() {}` <br/> Declares a reusable block of code.                           |
 | event                  | Member                        | `event Action OnSomething;` <br/> Declares a notifier for changes or actions.              |
 
+# Method-specific Terms
+
+| **Keyword**            | **Formal Name**                 | **Example and Explanation**                                                                 |
+|-------------------------|---------------------------------|---------------------------------------------------------------------------------------------|
+| public                 | Access Modifier                | `int Do() => default;` <br/> Method accessible from anywhere.                              |
+| private                | Access Modifier                | `private int Do() => default;` <br/> Method accessible only within the class.              |
+| protected              | Access Modifier                | `protected int Do() => default;` <br/> Method accessible in the class and its derived classes. |
+| internal               | Access Modifier                | `internal int Do() => default;` <br/> Method accessible within the same assembly.          |
+| protected internal     | Access Modifier                | `protected internal int Do() => default;` <br/> Method accessible in derived classes or same assembly. |
+| private protected      | Access Modifier                | `private protected int Do() => default;` <br/> Method accessible in derived classes within same assembly. |
+| static                 | Modifier                      | `static int Do() => default;` <br/> Method belongs to the class, not an instance.          |
+| virtual                | Modifier                      | `virtual int Do() => default;` <br/> Method can be overridden in derived classes.          |
+| override               | Modifier                      | `override int Do() => default;` <br/> Provides a new implementation for a base class method. |
+| sealed                 | Modifier                      | `sealed override int Do() => default;` <br/> Prevents further overriding of the method.    |
+| abstract               | Modifier                      | `abstract int Do();` <br/> Declares a method without implementation.                       |
+| new                     | Modifier                      | `public new int Do() => default;` <br/> Hides a base class method with a new one in the derived class. |
+| async                  | Modifier                      | `async Task<int> Do() => await Task.FromResult(default);` <br/> Enables asynchronous method execution. |
+| unsafe                 | Modifier                      | `unsafe int Do() => default;` <br/> Allows use of unsafe code like pointers.               |
+| extern                 | Modifier                      | `extern int Do();` <br/> Declares a method implemented externally.                         |
+| partial                | Modifier                      | `partial int Do();` <br/> Splits method definitions across files.                          |
+| ref                   | Parameter Modifier             | `int Do(ref int value) => value;` <br/> Passes arguments by reference and allows modification. |
+| out                   | Parameter Modifier             | `int Do(out int value) { value = default; return value; }` <br/> Passes arguments by reference for output only. |
+| in                    | Parameter Modifier             | `int Do(in int value) => value;` <br/> Passes arguments by reference as read-only.         |
+| params                | Parameter Modifier             | `int Do(params int[] values) => values.Length;` <br/> Allows a variable number of arguments. |
+| default                | Parameter Value                | `int Do(int x = default) { return x; }` <br/> Specifies a default value for a parameter.   |
+| optional               | Parameter Value                | `int Do(int x = 42) { return x; }` <br/> Declares a parameter with an optional value.      || void                  | Return Type                   | `void Do() {}` <br/> Specifies no return value.                                            |
+| `<T>`                 | Generic Type Parameter         | `T Do<T>() => default;` <br/> Declares a generic type parameter.                           |
+| where                 | Generic Constraint             | `T Do<T>() where T : class => default;` <br/> Constrains generic type parameters.          |
+| `{}` block body       | Body Definition                | `int Do() { return default; }` <br/> Defines the method's block body.                      |
+| `=>` expression body  | Body Definition                | `int Do() => default;` <br/> Defines the method's expression body.                         |
+| yield                 | Iteration Statement            | `IEnumerable<int> Do() { yield return 1; }` <br/> Produces a value in an iterator method.  |
+| return                | Statement                     | `int Do() => 1;` <br/> Exits the method and optionally provides a value.                   |
+| throw                 | Statement                     | `int Do() => throw new Exception();` <br/> Signals an error by throwing an exception.      |
+| await                 | Statement                     | `async Task<int> Do() => await Task.FromResult(1);` <br/> Awaits an asynchronous operation. |
+| ref return            | Return Type                   | `ref int Do(ref int value) => ref value;` <br/> Returns a reference to a variable.         |
+| default               | Return Statement              | `int Do() => default;` <br/> Returns the default value for the return type.                |
+
 # Property-specific Terms
 
 | **Keyword/Concept**     | **Formal Name**                 | **Example and Explanation**                                                                 |
@@ -107,6 +108,7 @@
 | override                | Modifier                      | `override int MyProperty { get; set; }` <br/> Provides a new implementation for a base class property. |
 | sealed                  | Modifier                      | `sealed override int MyProperty { get; set; }` <br/> Prevents further overriding of the property. |
 | abstract                | Modifier                      | `abstract int MyProperty { get; set; }` <br/> Declares a property without implementation.  |
+| new                     | Modifier                      | `public new int MyProperty { get; set; }` <br/> Hides a base class property with a new one in the derived class. |
 | required                | Modifier                      | `required int MyProperty { get; set; }` <br/> Requires the property to be initialized during object creation. |
 | init                    | Accessor                      | `int MyProperty { get; init; }` <br/> Allows assignment only during object initialization. |
 | auto-prop               | Property Type                 | `int MyProperty { get; set; }` <br/> Declares a property with auto-generated backing field. |
@@ -119,3 +121,26 @@
 | get                     | Accessor                      | `int MyProperty { get { return _field; } }` <br/> Defines the getter for the property.     |
 | set                     | Accessor                      | `int MyProperty { get; set { _field = value; } }` <br/> Defines the setter for the property. |
 
+# Event-specific Terms
+
+| **Keyword/Concept**     | **Formal Name**                 | **Example and Explanation**                                                                 |
+|--------------------------|---------------------------------|---------------------------------------------------------------------------------------------|
+| public                  | Access Modifier                | `public event Action MyEvent;` <br/> Event accessible from anywhere.                       |
+| private                 | Access Modifier                | `private event Action MyEvent;` <br/> Event accessible only within the containing class.   |
+| protected               | Access Modifier                | `protected event Action MyEvent;` <br/> Event accessible in the class and its derived classes. |
+| internal                | Access Modifier                | `internal event Action MyEvent;` <br/> Event accessible within the same assembly.          |
+| protected internal      | Access Modifier                | `protected internal event Action MyEvent;` <br/> Event accessible in derived classes or same assembly. |
+| private protected       | Access Modifier                | `private protected event Action MyEvent;` <br/> Event accessible in derived classes within the same assembly. |
+| static                  | Modifier                      | `static event Action MyEvent;` <br/> Event belongs to the class, not an instance.          |
+| virtual                 | Modifier                      | `virtual event Action MyEvent;` <br/> Event can be overridden in derived classes.          |
+| override                | Modifier                      | `override event Action MyEvent;` <br/> Provides a new implementation for a base class event. |
+| sealed                  | Modifier                      | `sealed override event Action MyEvent;` <br/> Prevents further overriding of the event.    |
+| abstract                | Modifier                      | `abstract event Action MyEvent;` <br/> Declares an event without implementation.           |
+| new                     | Modifier                      | `public new event Action MyEvent;` <br/> Hides a base class event with a new one in the derived class. |
+| add                     | Accessor                      | `event Action MyEvent { add { /* logic */ } remove { } }` <br/> Customizes event subscription. |
+| remove                  | Accessor                      | `event Action MyEvent { add { } remove { /* logic */ } }` <br/> Customizes event unsubscription. |
+| field                   | Backing Field Attribute        | `[field: NonSerialized] public event Action MyEvent;` <br/> Applies an attribute to the auto-generated backing field. |
+| delegate                | Delegate Type                 | `public delegate void MyDelegate(); public event MyDelegate MyEvent;` <br/> Declares a delegate type for the event. |
+| multicast               | Event Behavior                | `event Action MyEvent; MyEvent += Handler1; MyEvent += Handler2;` <br/> Supports multiple subscribers. |
+| subscribe               | Event Action                  | `MyEvent += Handler;` <br/> Adds a handler to the event.                                    |
+| unsubscribe             | Event Action                  | `MyEvent -= Handler;` <br/> Removes a handler from the event.                              |
