@@ -29,10 +29,13 @@
 
 ## Concepts
 
-| **Keyword**            | **Formal Name**                 | **Example and Explanation**                                                                 |
-|-|-|-
-| inherited | Concept | `class MyDerivedClass : MyBaseClass {}`<br/> Represents a class that derives from a base class.
-| derived | Concept | `class MyDerivedClass : MyBaseClass {}`<br/>  Represents a subclass extending another class.
-| concrete | Concept | `class MyConcreteClass {}`<br/>  Represents a fully implemented class that can be instantiated.
-| abstract | Concept | `abstract class MyAbstractClass {}`<br/>  Represents a class that cannot be instantiated and may contain unimplemented methods.
-
+| **Keyword**            | **Example and Explanation**                                                                 |
+|-------------------------|---------------------------------------------------------------------------------------------|
+| inherited              | `class MyDerivedClass : MyBaseClass {}` <br/> Represents a class that derives from a base class. |
+| derived                | `class MyDerivedClass : MyBaseClass {}` <br/> Represents a subclass extending another class. |
+| concrete               | `class MyConcreteClass {}` <br/> Represents a fully implemented class that can be instantiated. |
+| abstract               | `abstract class MyAbstractClass {}` <br/> Represents a class that cannot be instantiated and may contain unimplemented methods. |
+| implemented            | `class MyClass : IMyInterface {}` <br/> Represents a class that implements an interface. |
+| multiple inheritance   | `class MyClass : Base1, Base2 {}` <br/> Not supported in C# for classes; only multiple-interfaces can be inherited. |
+| generic                | `class MyClass<T> {}` <br/> Represents a class that operates on a generic type parameter. |
+| disposable             | `class MyClass : IDisposable { public void Dispose() { } }` <br/> Represents a class that implements the `IDisposable` interface for resource cleanup. |
