@@ -1,4 +1,4 @@
-## Constructs
+# Constructs
 
 | C# Construct      | Primary Verbs (Actions)                        |
 |--------------------|-----------------------------------------------|
@@ -60,7 +60,7 @@
 | ref return            | Return Type                   | `ref int Do(ref int value) => ref value;` <br/> Returns a reference to a variable.         |
 | default               | Return Statement              | `int Do() => default;` <br/> Returns the default value for the return type.                |
 
-## Class-specific Terms
+# Class-specific Terms
 
 | **Keyword**            | **Formal Name**                 | **Example and Explanation**                                                                 |
 |-------------------------|---------------------------------|---------------------------------------------------------------------------------------------|
