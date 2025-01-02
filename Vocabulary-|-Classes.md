@@ -30,8 +30,9 @@
 ## Concepts
 
 | **Keyword**            | **Formal Name**                 | **Example and Explanation**                                                                 |
-|-------------------------|---------------------------------|--------------------------------------------------------------------------------------------| inherited | Concept | class MyDerivedClass : MyBaseClass {}  Represents a class that derives from a base class.
-| derived | Concept | class MyDerivedClass : MyBaseClass {}  Represents a subclass extending another class.
-| concrete | Concept | class MyConcreteClass {}  Represents a fully implemented class that can be instantiated.
-| abstract | Concept | abstract class MyAbstractClass {}  Represents a class that cannot be instantiated and may contain unimplemented methods.
+|-|-|-
+| inherited | Concept | `class MyDerivedClass : MyBaseClass {}`<br/> Represents a class that derives from a base class.
+| derived | Concept | `class MyDerivedClass : MyBaseClass {}`<br/>  Represents a subclass extending another class.
+| concrete | Concept | `class MyConcreteClass {}`<br/>  Represents a fully implemented class that can be instantiated.
+| abstract | Concept | `abstract class MyAbstractClass {}`<br/>  Represents a class that cannot be instantiated and may contain unimplemented methods.
 
