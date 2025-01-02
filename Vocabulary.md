@@ -101,6 +101,8 @@ In some languages, methods and functions are distinct concepts, where methods ar
 
 # Property-specific Terms
 
+In C#, properties and fields are distinct concepts. A **field** is a direct storage mechanism for data, while a **property** provides controlled access to that data through encapsulation. Unlike fields, properties use `get` and `set` accessors, which are essentially methods under the hood. The `get` accessor retrieves the value, and the `set` accessor assigns it, often including logic such as validation or transformation. This design allows properties to appear as simple data members while providing the flexibility and safety of methods. Fields, on the other hand, are accessed directly and do not offer this level of control or extensibility.
+
 | **Keyword/Concept**     | **Formal Name**                 | **Example and Explanation**                                                                 |
 |--------------------------|---------------------------------|---------------------------------------------------------------------------------------------|
 | public                  | Access Modifier                | `public int MyProperty { get; set; }` <br/> Property accessible from anywhere.             |
