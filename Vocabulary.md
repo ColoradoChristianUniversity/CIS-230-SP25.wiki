@@ -110,7 +110,7 @@
 | init                    | Accessor                      | `int MyProperty { get; init; }` <br/> Allows assignment only during object initialization. |
 | auto-prop               | Property Type                 | `int MyProperty { get; set; }` <br/> Declares a property with auto-generated backing field. |
 | computed                | Property Type                 | `int MyProperty => _field + 1;` <br/> Defines a property with logic but no backing field.  |
-| field                   | Backing Field Attribute        | `int MyProperty { get; set; } [field: NonSerialized]` <br/> Applies an attribute to the auto-generated backing field. |
+| field                   | Attribute        | `[field: NonSerialized] int MyProperty { get; set; }` <br/> Applies an attribute to the auto-generated backing field. |
 | readonly<br/>(concept)      | Accessibility         | `int MyProperty { get; }` <br/> Property can only be read, not set.                       |
 | write-only<br/>(concept)    | Accessibility         | `int MyProperty { set { _field = value; } }` <br/> Property can only be written, not read. |
 | private read<br/>(concept)  | Accessibility         | `int MyProperty { private get; set; }` <br/> Getter is private, setter is public or internal. |
