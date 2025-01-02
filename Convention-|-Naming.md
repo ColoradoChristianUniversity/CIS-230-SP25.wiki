@@ -12,16 +12,16 @@ Naming conventions in C# and other languages go beyond ensuring consistent and r
 
 ## Applications
 
-| **Type**         | **C#**                          | **Python**                      | **JavaScript**                 | **Java**                      | **C++**                      |
-|-------------------|----------------------------------|----------------------------------|---------------------------------|--------------------------------|------------------------------|
-| **Class**         | PascalCase <br/> `class MyClass { }` | snake_case <br/> `class my_class:` | PascalCase <br/> `class MyClass {}` | PascalCase <br/> `class MyClass {}` | PascalCase <br/> `class MyClass {}` |
-| **Interface**     | PascalCase, `I` prefix <br/> `interface IMyInterface { }` | -                              | -                             | PascalCase <br/> `interface MyInterface {}` | PascalCase <br/> `class IMyInterface {}` |
-| **Property**      | PascalCase <br/> `public int MyProperty { get; set; }` | snake_case <br/> `my_property = 1` | camelCase <br/> `myProperty = 1;` | camelCase <br/> `private int myProperty;` | camelCase <br/> `int myProperty;` |
-| **Method**        | PascalCase <br/> `void DoSomething() { }` | snake_case <br/> `def do_something():` | camelCase <br/> `function doSomething() {}` | camelCase <br/> `void doSomething() { }` | camelCase <br/> `void doSomething() { }` |
-| **Event**         | PascalCase <br/> `public event EventHandler MyEvent;` | snake_case <br/> `my_event = Event()` | camelCase <br/> `this.onMyEvent = handler;` | camelCase <br/> `private void myEventHandler() { }` | camelCase <br/> `void myEventHandler() { }` |
-| **Field (public)** | PascalCase <br/> `public int MyField;` | snake_case <br/> `my_field = 1` | camelCase <br/> `this.myField = 1;` | camelCase <br/> `public int myField;` | camelCase <br/> `int myField;` |
-| **Field (private)**| camelCase with `_` prefix <br/> `private int _myField;` | snake_case with `_` prefix <br/> `self._my_field = 1` | camelCase with `_` prefix <br/> `this._myField = 1;` | camelCase <br/> `private int myField;` | camelCase with `_` prefix <br/> `int _myField;` |
-| **Parameter**     | camelCase <br/> `void DoSomething(int myParam) { }` | snake_case <br/> `def do_something(my_param):` | camelCase <br/> `function doSomething(myParam) {}` | camelCase <br/> `void doSomething(int myParam) { }` | camelCase <br/> `void doSomething(int myParam) { }` |
-| **Local Variable**| camelCase <br/> `int localVar = 0;` | snake_case <br/> `local_var = 0` | camelCase <br/> `let localVar = 0;` | camelCase <br/> `int localVar = 0;` | camelCase <br/> `int localVar = 0;` |
-| **Constant**      | PascalCase <br/> `const int MyConstant = 42;` | UPPER_CASE <br/> `MY_CONSTANT = 42` | UPPER_CASE <br/> `const MY_CONSTANT = 42;` | UPPER_CASE <br/> `static final int MY_CONSTANT = 42;` | UPPER_CASE <br/> `const int MY_CONSTANT = 42;` |
-| **Enum**          | PascalCase <br/> `enum Color { Red, Green }` | snake_case or UPPER_CASE <br/> `class Color(Enum): RED = 1` | PascalCase or camelCase <br/> `const Color = { RED: 1, GREEN: 2 };` | PascalCase <br/> `enum Color { RED, GREEN }` | PascalCase <br/> `enum Color { RED, GREEN };` |
+| **Type**         | **C#**                          | **Python**                      | **JavaScript**                 |
+|-------------------|----------------------------------|----------------------------------|---------------------------------|
+| **Class**         | PascalCase <br/> `class MyClass { }` | snake_case <br/> `class my_class:` | PascalCase <br/> `class MyClass {}` |
+| **Interface**     | PascalCase, `I` prefix <br/> `interface IMyInterface { }` | -                              | -                             |
+| **Property**      | PascalCase <br/> `public int MyProperty { get; set; }` | snake_case <br/> `my_property = 1` | camelCase <br/> `myProperty = 1;` |
+| **Method**        | PascalCase <br/> `void DoSomething() { }` | snake_case <br/> `def do_something():` | camelCase <br/> `function doSomething() {}` |
+| **Event**         | PascalCase <br/> `public event EventHandler MyEvent;` | snake_case <br/> `my_event = Event()` | camelCase <br/> `this.onMyEvent = handler;` |
+| **Field (public)** | PascalCase <br/> `public int MyField;` | snake_case <br/> `my_field = 1` | camelCase <br/> `this.myField = 1;` |
+| **Field (private)**| camelCase with `_` prefix <br/> `private int _myField;` | snake_case with `_` prefix <br/> `self._my_field = 1` | camelCase with `_` prefix <br/> `this._myField = 1;` |
+| **Parameter**     | camelCase <br/> `void DoSomething(int myParam) { }` | snake_case <br/> `def do_something(my_param):` | camelCase <br/> `function doSomething(myParam) {}` |
+| **Local Variable**| camelCase <br/> `int localVar = 0;` | snake_case <br/> `local_var = 0` | camelCase <br/> `let localVar = 0;` |
+| **Constant**      | PascalCase <br/> `const int MyConstant = 42;` | UPPER_CASE <br/> `MY_CONSTANT = 42` | UPPER_CASE <br/> `const MY_CONSTANT = 42;` |
+| **Enum**          | PascalCase <br/> `enum Color { Red, Green }` | snake_case or UPPER_CASE <br/> `class Color(Enum): RED = 1` | PascalCase or camelCase <br/> `const Color = { RED: 1, GREEN: 2 };` |
