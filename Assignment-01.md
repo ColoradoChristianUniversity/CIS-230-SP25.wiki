@@ -72,3 +72,15 @@
 1. Stage changes: `git add .`  
 2. Commit: `git commit -m "Add Client.Library, rename Class1 to Greeting, and integrate with Client"`  
 3. Push: `git push`.  
+
+## Enhance your project
+
+### Acceptance criteria
+
+1. Prompt the user for their first name using `Console.ReadLine()`. 
+1. Concatenate their first & last: `Tim Valley`.
+1. Prompt the user for their last name using `Console.ReadLine()`. 
+1. Prompt the user for their birth year using `Console.ReadLine()`.
+1. Calculate the user's age from their birth year: '25'.
+1. Update `SayHello()` to accept 2 parameters: `(string name, int age)`.
+1. Write to the console a message like "Hello, Tim! Your age is 25."
