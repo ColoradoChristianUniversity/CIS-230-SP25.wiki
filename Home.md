@@ -20,7 +20,22 @@ Handy video: https://youtu.be/iTvRCH9Lng8
 
 | Student Id | Student | GitHub | OS |
 |-|-|-|-|
-| 0590274 | [Jonathan Olson](mailto:jdolson@students.ccu.edu) | - | - |
-| 0581466 | [Levi Santoro](mailto:lsantoro@students.ccu.edu) | - | - |
-| 0588265 | [Brady Pacheco](mailto:bpacheco@students.ccu.edu) | - | - |
-| 0593639 | [Gabriel Ring](mailto:gring@students.ccu.edu) | - | - |
+| 0590274 | [(JD) Jonathan Olson](mailto:jdolson@students.ccu.edu) | - | Windows |
+| 0581466 | [Levi Santoro](mailto:lsantoro@students.ccu.edu) | - | Windows |
+| 0588265 | [Brady Pacheco](mailto:bpacheco@students.ccu.edu) | - | Mac |
+| 0593639 | [Gabriel Ring](mailto:gring@students.ccu.edu) | - | Windows |
+
+## Topic order
+
+For the most part, we will attempt to follow this order of topics. 
+
+ * Frameworks & Libraries
+ * Solutions & Projects
+ * IDE & Command Line
+ * Variables & Data types
+ * Flow control & Loops
+ * Methods & Parameters
+ * Properties & Fields
+ * Classes & Interfaces
+ * Events & Handlers
+ * Rules & Conventions
