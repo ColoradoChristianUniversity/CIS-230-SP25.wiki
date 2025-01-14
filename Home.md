@@ -18,12 +18,12 @@ Handy video: https://youtu.be/iTvRCH9Lng8
 
 ## Students
 
-| Student Id | Student | GitHub | OS |
-|-|-|-|-|
-| 0590274 | [(JD) Jonathan Olson](mailto:jdolson@students.ccu.edu) | - | Windows |
-| 0581466 | [Levi Santoro](mailto:lsantoro@students.ccu.edu) | - | Windows |
-| 0588265 | [Brady Pacheco](mailto:bpacheco@students.ccu.edu) | - | Mac |
-| 0593639 | [Gabriel Ring](mailto:gring@students.ccu.edu) | - | Windows |
+| Student Id | Student | GitHub | OS | Year | Major | Home | Sibs
+|-|-|-|-|-|-|-|-|
+| 0590274 | [(JD) Jonathan Olson](mailto:jdolson@students.ccu.edu) | - | Windows | Jr | Fin | Twin
+| 0581466 | [Levi Santoro](mailto:lsantoro@students.ccu.edu) | - | Windows | Jr | End/PM | Youngest
+| 0588265 | [Brady Pacheco](mailto:bpacheco@students.ccu.edu) | - | Mac | Jr | Parker | Bus | Only
+| 0593639 | [(Gabe) Gabriel Ring](mailto:gring@students.ccu.edu) | - | Windows | Jr | CIS | Youngest
 
 ## Topic order
 
