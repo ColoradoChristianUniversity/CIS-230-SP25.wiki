@@ -1,14 +1,17 @@
-Welcome to the CIS-230-SP25 wiki!
+# Welcome
 
-* Create Console app
-* Interaction menu
-* Progress bar
-* Get HTTP request
-* Serialize JSON object
-* Write local file
-* Output formatted text
-* Read local file
-* Edit data in-memory
-* Move local files
-* Post HTTP request
-* 
+**Prerequisites**
+
+1. Install .NET 9 (https://get.dot.net)
+   * Install Visual Studio Code (https://code.visualstudio.com)
+   * [C# Dev Kit Extension](https://[marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit))
+   * [GitHub Copilot extension](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot)
+   * [Polyglot Notebooks extension](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.dotnet-interactive-vscode)
+1. Install Git for Windows (https://git-scm.com/downloads)
+1. Create a GitHub account (https://github.com)
+   * Send GitHub account to Professor Nixon (jnixon@ga.ccu.edu)
+   * Apply for GitHub student (https://github.com/education/students)
+
+
+
+
