@@ -1,5 +1,7 @@
 ## Prerequisites
 
+Handy video: https://youtu.be/iTvRCH9Lng8
+
 1. Install .NET 9 (https://get.dot.net)
    * Install Visual Studio Code (https://code.visualstudio.com)
    * [C# Dev Kit Extension](https://[marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit))
