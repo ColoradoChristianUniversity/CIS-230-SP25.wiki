@@ -1,6 +1,4 @@
-# Welcome
-
-**Prerequisites**
+## Prerequisites
 
 1. Install .NET 9 (https://get.dot.net)
    * Install Visual Studio Code (https://code.visualstudio.com)
@@ -12,6 +10,11 @@
    * Send GitHub account to Professor Nixon (jnixon@ga.ccu.edu)
    * Apply for GitHub student (https://github.com/education/students)
 
+## Students
 
-
-
+| Student Id | Student | GitHub | OS |
+|-|-|-|-|
+| 0590274 | [Jonathan Olson](mailto:jdolson@students.ccu.edu) | - | - |
+| 0581466 | [Levi Santoro](mailto:lsantoro@students.ccu.edu) | - | - |
+| 0588265 | [Brady Pacheco](mailto:bpacheco@students.ccu.edu) | - | - |
+| 0593639 | [Gabriel Ring](mailto:gring@students.ccu.edu) | - | - |
