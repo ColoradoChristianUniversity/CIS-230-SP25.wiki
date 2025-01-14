@@ -1,3 +1,7 @@
+| .NET<br/>Version | C#<br/>Version | IDE | Brightspace
+| :-: | :-: | :-: | :-:
+| 9 | 12 | VS Code | [CIS-230](https://mycourses.ccu.edu/d2l/le/lessons/39067)
+
 ## Prerequisites
 
 Handy video: https://youtu.be/iTvRCH9Lng8
