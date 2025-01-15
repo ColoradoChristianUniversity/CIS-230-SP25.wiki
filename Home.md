@@ -33,6 +33,7 @@ For the most part, we will attempt to follow this order of topics.
  * Solutions & Projects
  * IDE & Command Line
  * Variables & Data types
+ * Arrays & Containers
  * Flow control & Loops
  * Methods & Parameters
  * Properties & Fields
