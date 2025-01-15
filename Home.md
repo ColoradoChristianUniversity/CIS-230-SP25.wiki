@@ -31,8 +31,8 @@ For the most part, we will attempt to follow this order of topics.
 
  * Git & GitHub
  * Frameworks & Libraries
+ * IDE & `dotnet` Command Line
  * Solutions & Projects
- * IDE & Command Line
  * Variables & Data types
  * Arrays & Containers
  * Flow control & Loops
