@@ -35,6 +35,7 @@ For the most part, we will attempt to follow this order of topics.
  * Variables & Data types
  * Arrays & Containers
  * Flow control & Loops
+ * LINQ & Lambdas
  * Methods & Parameters
  * Properties & Fields
  * Classes & Interfaces
