@@ -29,6 +29,7 @@ Handy video: https://youtu.be/iTvRCH9Lng8
 
 For the most part, we will attempt to follow this order of topics. 
 
+ * Git & GitHub
  * Frameworks & Libraries
  * Solutions & Projects
  * IDE & Command Line
@@ -39,5 +40,6 @@ For the most part, we will attempt to follow this order of topics.
  * Methods & Parameters
  * Properties & Fields
  * Classes & Interfaces
- * Events & Handlers
  * Rules & Conventions
+ * Async & Enumerable
+ * Events & Handlers
