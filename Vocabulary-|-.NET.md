@@ -1,5 +1,3 @@
-### **.NET Commands**
-
 | **Command**        | **Example and Explanation**                                                                                     |
 |---------------------|-----------------------------------------------------------------------------------------------------------------|
 | `dotnet build`     | Builds a .NET project and generates the compiled output (DLL or EXE).                                           |
