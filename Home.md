@@ -2,13 +2,13 @@
 | :-: | :-: | :-: | :-:
 | 9 | 12 | VS Code | [CIS-230](https://mycourses.ccu.edu/d2l/le/lessons/39067)
 
-## Prerequisites
-
-Handy videos: 
+## Handy videos: 
 
  * https://youtu.be/iTvRCH9Lng8 (installing)
  * https://youtu.be/QR5Bgo2PEiY (GitHub classroom)
  * https://youtu.be/HfVqlmCHegA (Ethics)
+
+## Prerequisites
 
 1. Install .NET 9 (https://get.dot.net)
    * Install Visual Studio Code (https://code.visualstudio.com)
