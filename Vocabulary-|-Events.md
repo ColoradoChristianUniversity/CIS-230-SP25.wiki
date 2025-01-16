@@ -25,22 +25,34 @@ In C#, **events** are special members used to provide a messaging mechanism betw
 ## Example
 
 ```csharp
+using System;
+
 var user = new User();
 user.LoggedIn += HandleUserLogin;
 user.Login();
 
-void HandleUserLogin(object sender, DateTime loginTime)
+void HandleUserLogin(object sender, LoginEventArgs e)
 {
-    Console.WriteLine($"User logged in at {loginTime}");
+    Console.WriteLine($"User logged in at {e.LoginTime}");
+}
+
+class LoginEventArgs : EventArgs
+{
+    public DateTime LoginTime { get; }
+
+    public LoginEventArgs(DateTime loginTime)
+    {
+        LoginTime = loginTime;
+    }
 }
 
 class User
 {
-    public event EventHandler<DateTime> LoggedIn;
+    public event EventHandler<LoginEventArgs> LoggedIn;
 
     public void Login()
     {
-        LoggedIn?.Invoke(this, DateTime.Now);
+        LoggedIn?.Invoke(this, new LoginEventArgs(DateTime.Now));
     }
 }
 ```
