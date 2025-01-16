@@ -39,3 +39,37 @@
 | **multiple inheritance** | `class MyClass : Base1, Base2 {}` <br/> Not supported in C# for classes; multiple interfaces can be inherited, but not multiple base classes. |
 | **generic**            | `class MyClass<T> {}` <br/> Represents a class that operates on a generic type parameter, allowing flexibility with different data types. The class must define the generic parameter(s) using angle brackets (`<T>`). |
 | **disposable**         | `class MyClass : IDisposable { public void Dispose() { } }` <br/> Represents a class that implements the `IDisposable` interface to release unmanaged resources. The `Dispose` method must be properly implemented for cleanup. |
+
+```csharp
+interface IAnimal
+{
+    void Speak();
+    string Name { get; set; }
+}
+
+abstract class Animal : IAnimal
+{
+    public abstract void Speak();
+    public string Name { get; set; }
+}
+
+class Dog : Animal
+{
+    private readonly string _say;
+
+    public Dog(string say)
+    {
+        _say = say;
+    }
+
+    public override void Speak()
+    {
+        Console.WriteLine(_say);
+    }
+
+    public void Wag()
+    {
+        Console.WriteLine("Wagging tail");
+    }
+}
+```
