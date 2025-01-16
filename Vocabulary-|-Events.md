@@ -21,3 +21,26 @@ In C#, **events** are special members used to provide a messaging mechanism betw
 | multicast               | Event Behavior                | `event Action MyEvent; MyEvent += Handler1; MyEvent += Handler2;` <br/> Supports multiple subscribers. |
 | subscribe               | Event Action                  | `MyEvent += Handler;` <br/> Adds a handler to the event.                                    |
 | unsubscribe             | Event Action                  | `MyEvent -= Handler;` <br/> Removes a handler from the event.                              |
+
+## Example
+
+```csharp
+var user = new User();
+user.LoggedIn += HandleUserLogin;
+user.Login();
+
+void HandleUserLogin(object sender, DateTime loginTime)
+{
+    Console.WriteLine($"User logged in at {loginTime}");
+}
+
+class User
+{
+    public event EventHandler<DateTime> LoggedIn;
+
+    public void Login()
+    {
+        LoggedIn?.Invoke(this, DateTime.Now);
+    }
+}
+```
