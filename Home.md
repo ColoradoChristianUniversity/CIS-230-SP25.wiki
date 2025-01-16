@@ -4,7 +4,11 @@
 
 ## Prerequisites
 
-Handy video: https://youtu.be/iTvRCH9Lng8
+Handy videos: 
+
+ * https://youtu.be/iTvRCH9Lng8 (installing)
+ * https://youtu.be/QR5Bgo2PEiY (GitHub classroom)
+ * https://youtu.be/HfVqlmCHegA (Ethics)
 
 1. Install .NET 9 (https://get.dot.net)
    * Install Visual Studio Code (https://code.visualstudio.com)
