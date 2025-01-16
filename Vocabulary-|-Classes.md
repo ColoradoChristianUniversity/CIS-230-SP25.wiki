@@ -40,6 +40,8 @@
 | **generic**            | `class MyClass<T> {}` <br/> Represents a class that operates on a generic type parameter, allowing flexibility with different data types. The class must define the generic parameter(s) using angle brackets (`<T>`). |
 | **disposable**         | `class MyClass : IDisposable { public void Dispose() { } }` <br/> Represents a class that implements the `IDisposable` interface to release unmanaged resources. The `Dispose` method must be properly implemented for cleanup. |
 
+## Example
+
 ```csharp
 interface IAnimal
 {
