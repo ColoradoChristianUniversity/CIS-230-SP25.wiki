@@ -3,7 +3,6 @@
 | 9 | 12 | VS Code | [CIS-230](https://mycourses.ccu.edu/d2l/le/lessons/39067)
 
 * [Brightspace](https://mycourses.ccu.edu/d2l/home/39067)
-* Assignment 01: https://classroom.github.com/a/MNMQfaAm
 
 ## Handy videos: 
 
